@@ -1,0 +1,10 @@
+[build]
+  publish = "."
+
+# The project has no root index.html, so serve the newsletter at the home URL.
+# A rewrite (status 200) keeps the URL at "/" so relative paths like
+# ./images/... and ./landing-page/index.html still resolve correctly.
+[[redirects]]
+  from = "/"
+  to = "/newsletter.html"
+  status = 200
