@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You — Consultation Confirmed | Suresh Kumar Business Advisory</title>
+  <style>
+    :root {
+      --navy: #1a3c5e;
+      --deep-navy: #0b1d30;
+      --gold: #d4a94c;
+      --crimson: #c8102e;
+      --success-green: #2e7d32;
+      --success-bg: #e8f5e9;
+      --warm-white: #fcfaf6;
+      --light-gray: #f4f6f8;
+      --border-gray: #dce3eb;
+      --text-dark: #2d3748;
+      --text-muted: #5a6a7e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: var(--light-gray);
+      color: var(--text-dark);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Brand Bar */
+    .top-bar {
+      background-color: var(--navy);
+      border-bottom: 4px solid var(--gold);
+      padding: 18px 24px;
+    }
+    .top-bar-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      background: var(--gold);
+      color: var(--navy);
+      border-radius: 50%;
+      font-weight: bold;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .brand-text h1 {
+      font-size: 20px;
+      color: #ffffff;
+      line-height: 1.2;
+      font-weight: bold;
+    }
+    .brand-text p {
+      font-size: 11px;
+      color: var(--gold);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-weight: bold;
+    }
+
+    /* Main Container */
+    .page-container {
+      max-width: 800px;
+      margin: 40px auto 60px auto;
+      padding: 0 20px;
+    }
+
+    /* Confirmation Card */
+    .thankyou-card {
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      overflow: hidden;
+      border: 1px solid var(--border-gray);
+      text-align: center;
+    }
+
+    /* Header Banner */
+    .card-header {
+      background: linear-gradient(135deg, var(--deep-navy) 0%, var(--navy) 100%);
+      color: #ffffff;
+      padding: 44px 32px 36px 32px;
+    }
+    .success-icon-wrap {
+      width: 64px;
+      height: 64px;
+      background: var(--gold);
+      color: var(--navy);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      font-weight: bold;
+      margin: 0 auto 16px auto;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .card-header h2 {
+      font-size: 28px;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+    .card-header p {
+      font-size: 16px;
+      color: #c5d7e8;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+
+    /* Body Details */
+    .card-body {
+      padding: 36px 32px;
+      text-align: left;
+    }
+
+    /* Summary Details Box */
+    .summary-box {
+      background: var(--warm-white);
+      border: 1px solid #ebd9b5;
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      padding: 20px 24px;
+      margin-bottom: 30px;
+    }
+    .summary-box h3 {
+      font-size: 17px;
+      color: var(--navy);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .summary-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 24px;
+      font-size: 14px;
+    }
+    .summary-item strong {
+      color: var(--text-dark);
+      display: block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+    .summary-item span {
+      font-size: 15px;
+      font-weight: bold;
+      color: var(--navy);
+    }
+
+    /* Timeline Section */
+    .timeline-wrap {
+      margin: 28px 0;
+    }
+    .timeline-wrap h3 {
+      font-size: 18px;
+      color: var(--navy);
+      margin-bottom: 18px;
+    }
+    .timeline-step {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .step-num {
+      width: 32px;
+      height: 32px;
+      background: var(--navy);
+      color: var(--gold);
+      font-weight: bold;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 15px;
+    }
+    .step-content h4 {
+      font-size: 15px;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .step-content p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    /* Action Buttons */
+    .action-wrap {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-gray);
+    }
+    .btn-primary {
+      background-color: var(--crimson);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: bold;
+      padding: 14px 28px;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .btn-primary:hover {
+      background-color: #a50b23;
+    }
+    .btn-secondary {
+      background-color: var(--navy);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: bold;
+      padding: 14px 28px;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .btn-secondary:hover {
+      background-color: #0f2a45;
+    }
+
+    /* Direct Contact Box */
+    .direct-contact {
+      background: #f8fafc;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+      text-align: center;
+      border: 1px solid var(--border-gray);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      .summary-grid {
+        grid-template-columns: 1fr;
+      }
+      .card-body {
+        padding: 24px 20px;
+      }
+      .action-wrap {
+        flex-direction: column;
+      }
+      .btn-primary, .btn-secondary {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <a href="../newsletter.html" class="brand-wrap">
+        <div class="brand-logo">SK</div>
+        <div class="brand-text">
+          <h1>Suresh Kumar</h1>
+          <p>Business Advisory</p>
+        </div>
+      </a>
+      <a href="../newsletter.html" style="color: #c5d7e8; text-decoration: none; font-size: 13px;">&larr; Back to Newsletter</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <div class="thankyou-card">
+
+      <!-- Success Header -->
+      <div class="card-header">
+        <div class="success-icon-wrap">&#10003;</div>
+        <h2>Thank You! Your Consultation is Booked</h2>
+        <p>We have reserved your complimentary 30-minute strategic advisory session with Suresh Kumar.</p>
+      </div>
+
+      <!-- Card Body Content -->
+      <div class="card-body">
+
+        <!-- Booking Summary Box -->
+        <div class="summary-box">
+          <h3>&#128197; Booking Details</h3>
+          <div class="summary-grid">
+            <div class="summary-item">
+              <strong>Attendee</strong>
+              <span id="dispName">Valued Client</span>
+            </div>
+            <div class="summary-item">
+              <strong>Company</strong>
+              <span id="dispCompany">Growing Enterprise</span>
+            </div>
+            <div class="summary-item">
+              <strong>Scheduled Date</strong>
+              <span id="dispDate">Upcoming Business Day</span>
+            </div>
+            <div class="summary-item">
+              <strong>Time Slot</strong>
+              <span id="dispTime">Confirmed Slot (IST)</span>
+            </div>
+            <div class="summary-item">
+              <strong>Primary Topic</strong>
+              <span id="dispTopic">Strategic Financial Advisory</span>
+            </div>
+            <div class="summary-item">
+              <strong>Reference Number</strong>
+              <span id="dispRef">SK-ADV-2026-CONF</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- What to Expect Next -->
+        <div class="timeline-wrap">
+          <h3>What Happens Next</h3>
+          
+          <div class="timeline-step">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h4>Calendar Invite &amp; Video Link</h4>
+              <p>Within 10 minutes, our office will send an official calendar invitation with your secure Google Meet / Zoom link to your email address.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h4>Quick Preparation</h4>
+              <p>To maximize your 30 minutes, please keep your latest revenue figures, recent P&amp;L summary, or specific 2027 financial questions handy.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h4>Direct Consultation with Suresh Kumar</h4>
+              <p>We will dive directly into your cash flow, tax structuring, or growth strategy and provide you with an actionable priority roadmap.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Links -->
+        <div class="action-wrap">
+          <a href="../newsletter.html" class="btn-primary">&larr; Return to Newsletter</a>
+          <a href="tel:+919876543210" class="btn-secondary">&#9742; Call Office: +91 98765 43210</a>
+        </div>
+
+        <!-- Direct Contact Footer within Box -->
+        <div class="direct-contact">
+          <p>Questions or need to reschedule? Email us directly at <strong>suresh@skadvisory.com</strong> or call <strong>+91 98765 43210</strong> (Mon–Sat, 9:30 AM – 6:30 PM IST).</p>
+        </div>
+
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Suresh Kumar Business Advisory. All rights reserved. &bull; Mumbai, Maharashtra, India</p>
+    </footer>
+  </main>
+
+  <!-- URL Parameter Extractor for Personalized Summary -->
+  <script>
+    (function() {
+      const params = new URLSearchParams(window.location.search);
+      const name = params.get('fullName');
+      const company = params.get('companyName');
+      const date = params.get('consultDate');
+      const time = params.get('timeSlot');
+      const topic = params.get('advisoryTopic');
+
+      if (name) document.getElementById('dispName').textContent = name;
+      if (company) document.getElementById('dispCompany').textContent = company;
+      if (date) {
+        try {
+          const d = new Date(date + 'T00:00:00');
+          const formatted = d.toLocaleDateString('en-IN', { weekday: 'short', year: 'numeric', month: 'short', day: 'numeric' });
+          document.getElementById('dispDate').textContent = formatted;
+        } catch(e) {
+          document.getElementById('dispDate').textContent = date;
+        }
+      }
+      if (time) document.getElementById('dispTime').textContent = time;
+      if (topic) document.getElementById('dispTopic').textContent = topic;
+
+      // Generate randomized reference ID
+      const randomSuffix = Math.floor(1000 + Math.random() * 9000);
+      document.getElementById('dispRef').textContent = 'SK-ADV-2026-' + randomSuffix;
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+================================================================================
+  SURESH KUMAR BUSINESS ADVISORY — NEWSLETTER PROJECT
+================================================================================
+
+OVERVIEW
+--------
+This project contains all production assets for the Suresh Kumar Business Advisory
+monthly newsletter. The newsletter is built as a single responsive HTML
+email (newsletter.html) using nested presentation tables and inline CSS.
+
+PROJECT STRUCTURE
+-----------------
+  START_HERE.txt ................. This file — project guide
+  newsletter.html ............... The finished newsletter (HTML email)
+  images/ ....................... Dedicated folder for optimized email images
+    ├── logo-sk.png ............. Header brand emblem (88x88 @2x, 2.4 KB)
+    ├── hero-advisory.png ....... Hero growth chart banner (1200x560 @2x, 39.9 KB)
+    ├── divider-gold.png ........ Gold accent divider (120x6 @2x, 0.1 KB)
+    ├── badge-1.png ............. Strategy 1 badge (84x84 @2x, 1.5 KB)
+    ├── badge-2.png ............. Strategy 2 badge (84x84 @2x, 1.9 KB)
+    ├── badge-3.png ............. Strategy 3 badge (84x84 @2x, 1.8 KB)
+    ├── badge-4.png ............. Strategy 4 badge (84x84 @2x, 1.7 KB)
+    ├── badge-5.png ............. Strategy 5 badge (84x84 @2x, 1.8 KB)
+    ├── icon-calendar.png ....... CTA consultation calendar icon (96x96 @2x, 1.7 KB)
+    ├── logo-sk-small.png ....... Footer brand insignia (72x72 @2x, 1.8 KB)
+    ├── icon-linkedin.png ....... LinkedIn social icon (64x64 @2x, 1.0 KB)
+    ├── icon-x.png .............. X / Twitter social icon (64x64 @2x, 1.1 KB)
+    └── icon-youtube.png ........ YouTube social icon (64x64 @2x, 0.6 KB)
+  landing-page/ ................. Interactive consultation booking & thank-you feature
+    ├── index.html .............. Interactive booking form (Book Now flow)
+    └── thank-you.html .......... Consultation confirmation & next steps page
+  README.md ..................... Complete project documentation & guide
+  QA_MATRIX.md .................. Exhaustive 16-point HTML QA verification matrix
+  COMPATIBILITY_REPORT.md ....... Genuine test results & email client compatibility
+  COMPLETION_NOTE.md ............ Formal project completion & handover certificate
+
+NEWSLETTER SECTIONS
+-------------------
+  1. HEADER   — Company logo, name, tagline, and edition date
+  2. HERO     — Featured financial growth banner, headline, divider, subheadline
+  3. BODY     — Main article: "5 Financial Strategies Every Growing
+                Business Needs in 2027" with numbered strategy badges 1-5
+  4. CTA      — Call-to-action button linking to ./landing-page/index.html
+  5. FOOTER   — Contact info, social links, legal disclaimers, unsubscribe
+
+BOOK NOW & THANK YOU FEATURE (LANDING PAGE)
+-------------------------------------------
+  • Entry URL: ./landing-page/index.html (linked from the newsletter CTA button)
+  • Feature Capabilities:
+      - Interactive booking form with validation (name, email, phone, company,
+        annual turnover, primary advisory topic, date picker, time slot, notes).
+      - "Book Now" submission button routing to thank-you.html.
+  • Confirmation URL: ./landing-page/thank-you.html
+      - Displays dynamic personalized booking details, generated reference ID,
+        "What Happens Next" 3-step timeline, and quick-return to the newsletter.
+
+DESIGN & PERFORMANCE NOTES
+--------------------------
+  • Max width: 600px (desktop), fluid on mobile
+  • Brand colours: Navy #1a3c5e, Dark Navy #0b1d30, Red #c8102e, Gold #d4a94c, Warm White #fcfaf6
+  • Font stack: Arial, Helvetica, sans-serif
+  • Responsive breakpoints: 600px and 480px
+  • No JavaScript, CSS Grid, or Flexbox in newsletter.html — presentation tables only
+  • All base styles are inline; only media queries in <style> block
+  • HTML file size: ~30 KB (well under 100 KB limit)
+  • Total image weight: ~57 KB across all 13 high-DPI assets
+  • Fully tested across 375px, 480px, 600px, and desktop widths
+
+================================================================================
